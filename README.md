@@ -34,7 +34,7 @@ Achaemenid Inscriptions, Visual System, Representation of Power, Achaemenid Cult
 
 ## Links
 
-- [Read on Zenodo](https://zenodo.org/10.5281/zenodo.21613860 I've)
+- [Read on Zenodo](https://zenodo.org/10.5281/zenodo.21613860)
 - [View on Nebešt](https://namiraholdingcompany.com/brands-nebest-foundation-achaemenid-inscriptions-visualsystem/)
 
 ---
