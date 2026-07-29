@@ -1,6 +1,6 @@
 # From Stone to Command: An Analysis of the Visual System and Function of Achaemenid Inscriptions in the Representation of Power and Culture
 
-**DOI:** [https://doi.org/10.5281/zenodo.21613860]
+[![DOI](https://zenodo.org/badge/DOI/https://doi.org/10.5281/zenodo.21613860.svg)](https://doi.org/https://doi.org/10.5281/zenodo.21613860)
 
 ---
 
@@ -25,8 +25,8 @@ Achaemenid Inscriptions, Visual System, Representation of Power, Achaemenid Cult
 ## Article Details
 
 - **Title:** From Stone to Command: An Analysis of the Visual System and Function of Achaemenid Inscriptions in the Representation of Power and Culture
-- **Author:** [Haleh Ghoorchian]
-- **Published:** [2026/06/20]
+- **Author:** Haleh Ghoorchian
+- **Published:** 2026/06/20
 - **Publisher:** Nebešt Foundation
 - **License:** CC BY-NC 4.0
 
@@ -34,7 +34,7 @@ Achaemenid Inscriptions, Visual System, Representation of Power, Achaemenid Cult
 
 ## Links
 
-- [Read on Zenodo](https://doi.org/10.5281/zenodo.21613860)
+- [Read on Zenodo][![DOI](https://zenodo.org/badge/DOI/https://doi.org/10.5281/zenodo.21613860.svg)](https://doi.org/(https://doi.org/10.5281/zenodo.21613860))
 - [View on Nebešt](https://namiraholdingcompany.com/brands-nebest-foundation-achaemenid-inscriptions-visualsystem/)
 
 ---
