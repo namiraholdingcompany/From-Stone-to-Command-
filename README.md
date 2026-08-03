@@ -1,7 +1,6 @@
 # From Stone to Command: An Analysis of the Visual System and Function of Achaemenid Inscriptions in the Representation of Power and Culture
 
-[![DOI](https://zenodo.org/badge/DOI/https://doi.org/10.5281/zenodo.21613860.svg)](https://doi.org/https://doi.org/10.5281/zenodo.21613860)
-
+[![DOI](https://img.shields.io/badge/DOI-https://doi.org/10.5281/zenodo.20922446-blue.svg)](https://doi.org/https://doi.org/10.5281/zenodo.20922446)
 ---
 
 ## Abstract
